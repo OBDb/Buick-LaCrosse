@@ -4,6 +4,12 @@ test_cases:
     LACROSSE_TP_RL: 206.25
   response: 641056250080CE4
 - expected_values:
+    LACROSSE_TP_RL: 209
+  response: 641056250080D10
+- expected_values:
+    LACROSSE_TP_RL: 211.75
+  response: 641056250080D3C
+- expected_values:
     LACROSSE_TP_RL: 214.5
   response: 641056250080D68
 - expected_values:
